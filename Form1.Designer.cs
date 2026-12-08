@@ -42,6 +42,8 @@
             BtnStartGame = new Button();
             BtnYes = new Button();
             BtnNo = new Button();
+            LblOpponentsTurn = new Label();
+            LblYourTurn = new Label();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
@@ -155,6 +157,7 @@
             BtnStartGame.TabIndex = 11;
             BtnStartGame.Text = "Start Game";
             BtnStartGame.UseVisualStyleBackColor = true;
+            BtnStartGame.Click += BtnStartGame_Click;
             // 
             // BtnYes
             // 
@@ -176,11 +179,37 @@
             BtnNo.UseVisualStyleBackColor = true;
             BtnNo.Visible = false;
             // 
+            // LblOpponentsTurn
+            // 
+            LblOpponentsTurn.AutoSize = true;
+            LblOpponentsTurn.BackColor = Color.FromArgb(192, 192, 255);
+            LblOpponentsTurn.ForeColor = Color.Indigo;
+            LblOpponentsTurn.Location = new Point(417, 197);
+            LblOpponentsTurn.Name = "LblOpponentsTurn";
+            LblOpponentsTurn.Size = new Size(91, 15);
+            LblOpponentsTurn.TabIndex = 14;
+            LblOpponentsTurn.Text = "Opponents turn";
+            LblOpponentsTurn.Visible = false;
+            // 
+            // LblYourTurn
+            // 
+            LblYourTurn.AutoSize = true;
+            LblYourTurn.BackColor = Color.FromArgb(192, 192, 255);
+            LblYourTurn.ForeColor = Color.Indigo;
+            LblYourTurn.Location = new Point(434, 235);
+            LblYourTurn.Name = "LblYourTurn";
+            LblYourTurn.Size = new Size(56, 15);
+            LblYourTurn.TabIndex = 15;
+            LblYourTurn.Text = "Your turn";
+            LblYourTurn.Visible = false;
+            // 
             // FrmMiniDiceGame
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(484, 477);
+            ClientSize = new Size(540, 477);
+            Controls.Add(LblYourTurn);
+            Controls.Add(LblOpponentsTurn);
             Controls.Add(BtnNo);
             Controls.Add(BtnYes);
             Controls.Add(BtnStartGame);
@@ -221,5 +250,7 @@
         private Button BtnStartGame;
         private Button BtnYes;
         private Button BtnNo;
+        private Label LblOpponentsTurn;
+        private Label LblYourTurn;
     }
 }
